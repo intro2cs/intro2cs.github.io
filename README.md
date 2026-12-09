@@ -24,6 +24,6 @@ This is the course webpage for MF20006: Introduction to Computer Science for und
 | Nov 19 | 11 | Application Software - Frontend | [slides](slides/l10-frontend-slides.html) |
 | Nov 26 | 12 | Application Software - Backend | [slides](slides/l11-backend-slides.html) |
 | Dec 3  | 13 | Project Proposal |  |
-| Dec 10 | 14 | Multimedia and Signals |  |
-| Dec 17 | 15 | Cryptography |  |
+| Dec 10 | 14 | Cryptography | [slides](slides/l13-crypto-slides.pdf) |
+| Dec 17 | 15 | Review |  |
 | Dec 24 | 16 | Project Report |  |
